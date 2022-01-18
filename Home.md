@@ -1,5 +1,5 @@
-## Subwallet Extensions
-Subwallet is forked from polkadot-js/extension. We aim add many features but can rebase polkadot origin anytime.
+## SubWallet Extensions
+SubWallet is forked from polkadot-js/extension. We aim add many features but can rebase polkadot origin anytime.
 
 ## Main Concept
 ![Main Concept](./images/ExtensionConcept.png)
