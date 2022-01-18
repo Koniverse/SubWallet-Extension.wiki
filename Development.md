@@ -1,4 +1,4 @@
-# Development Guild
+# Development Guide
 
 ## Add an API
 - API is define in folder `packages/extension-koni-base/src/api`
