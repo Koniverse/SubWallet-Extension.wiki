@@ -101,3 +101,9 @@ Subwallet run test with [jest](https://jestjs.io/). Create new file with name `f
 
 ## Commit and Build
 - Please run `yarn lint` and `yarn test`
+- Versioning:
+  - Dev version: Dev version is auto generated with by Github Action.
+  - Stable version:
+    - Manual change version in main file package.json from x.y.z-nn to x.y.z
+    - Update CHANGELOG.md
+    - Github Action will auto generate version file of each package.
