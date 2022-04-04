@@ -2,8 +2,8 @@
 ![Screen Shot 2022-04-04 at 10 05 39 PM](https://user-images.githubusercontent.com/2582652/161577454-995d6718-1cad-4738-8d95-a80de069103d.png)
 
 ## Develop and main branches
-* **main branch** stores the official release history
-* **develop branch** serves as an integration branch for features
+* **master** stores the official release history
+* **koni-dev** serves as an integration branch for features
 * tag all commits in the **main** branch with a version number
 * default branch: **develop**
 
