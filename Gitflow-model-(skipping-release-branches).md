@@ -42,15 +42,15 @@
 * feature/feature-name-or-short-description
 * hotfix/bug-short-description
 * After completing an feature/hotfix, you create a pull request to merge the code into its based branch. In the pull request, you can link the pull request to the issue by using a supported keyword in the pull request's description or in a commit message:
-> close
-> closes
-> closed
-> fix
-> fixes
-> fixed
-> resolve
-> resolves
-> resolved
+* * close
+* * closes
+* * closed
+* * fix
+* * fixes
+* * fixed
+* * resolve
+* * resolves
+* * resolved
 
 ## Example
 Step 1: A new issue/task is opened
