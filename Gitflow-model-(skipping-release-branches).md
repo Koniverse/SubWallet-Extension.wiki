@@ -2,22 +2,22 @@
 ![Screen Shot 2022-04-04 at 10 05 39 PM](https://user-images.githubusercontent.com/2582652/161577454-995d6718-1cad-4738-8d95-a80de069103d.png)
 
 ## Develop and main branches
-* main branch stores the official release history
-* develop branch serves as an integration branch for features
-* tag all commits in the main branch with a version number
-* default branch: develop
+* **main branch** stores the official release history
+* **develop branch** serves as an integration branch for features
+* tag all commits in the **main** branch with a version number
+* default branch: **develop**
 
 ## Feature branches
 * each new feature should reside in its own branch
-* feature branches are generally created off to the latest develop branch
-* feature branches use develop as their parent branch
-* when a feature is complete, it gets merged back into develop
-* features should never interact directly with main
+* **feature** branches are generally created off to the latest **develop** branch
+* **feature** branches use develop as their parent branch
+* when a feature is complete, it gets merged back into **develop**
+* **features** should never interact directly with **main**
 
 ## Hotfix branches
-* “hotfix” branches are used to quickly patch production releases
-* hotfix branches are based on main instead of develop. This is the only branch that should fork directly off of main. 
-* as soon as the fix is complete, it should be merged into both main and develop, and main should be tagged with an updated version number.
+* **“hotfix”** branches are used to quickly patch production releases
+* **hotfix** branches are based on **main** instead of **develop**. This is the only branch that should fork directly off of **main**. 
+* as soon as the fix is complete, it should be merged into both **main** and **develop**, and **main** should be tagged with an updated version number.
 
 ## Pull Request
 
