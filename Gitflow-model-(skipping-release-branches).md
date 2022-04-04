@@ -1,21 +1,22 @@
-**Develop and main branches**
+## Develop and main branches
 * main branch stores the official release history
 * develop branch serves as an integration branch for features
 * tag all commits in the main branch with a version number
 * default branch: develop
 
-**Feature branches**
+## Feature branches
 * each new feature should reside in its own branch
 * feature branches are generally created off to the latest develop branch
 * feature branches use develop as their parent branch
 * when a feature is complete, it gets merged back into develop
 * features should never interact directly with main
-**Hotfix branches**
+
+## Hotfix branches
 * “hotfix” branches are used to quickly patch production releases
 * hotfix branches are based on main instead of develop. This is the only branch that should fork directly off of main. 
 * as soon as the fix is complete, it should be merged into both main and develop, and main should be tagged with an updated version number.
 
-**Pull Request**
+## Pull Request
 
 1. When creating a pull request, you add a brief overview of your feature, select the branch to which the code needs to be merged, and select the assignee who will be reviewing it.
 2. Once it is created, it is open for discussion or modifications.
