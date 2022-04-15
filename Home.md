@@ -3,14 +3,16 @@ Our SubWallet is forked from polkadot-js/extension. We aim to add more features 
 ## Main Concept
 ![Main Concept](https://github.com/Koniverse/Subwallet-V2/wiki/images/ExtensionConcept.png)
 The extension is compiled from folder `packages/extension-koni`
-- **Background environment**: The Background environment is compiled from `packages/extension-koni/src/background.ts`. 
-  - The Background is use to handle message from Extensions pages and Chrome tabs via Chrome API Message Passing.
-  - Save all state to store and persist to chrome storage.
-  - Run cronjob.
-- **Extension**: Is frontend and page of extension:
-  - popup.html: Frontend page open when click to extension icon in browser.
-  - portfolio.html: Frontend to display more complicated view.
-- **Inject Scripts**: Inject script into chrome tabs.
+- **Background environment**: 
+  * Compiled from `packages/extension-koni/src/background.ts`. 
+  - Used to handle messages from Extensions pages and Chrome tabs via Chrome API Message Passing.
+  - Save all states to store and persist to Chrome local storage.
+  - Run cronjobs.
+- **Extension**: 
+  - Frontend and page of extension
+  - popup.html: Frontend page opens when click on extension icon in browser.
+  - portfolio.html: Frontend displays more complicated view.
+- **Inject Scripts**: Inject scripts into Chrome tabs.
 
 All data requests must be called and processed in the background. Extension Pages and Inject Scripts use data from the background environment and do not call APIs directly. 
 
