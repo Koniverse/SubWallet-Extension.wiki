@@ -28,3 +28,11 @@ All data requests must be called and processed in the background. Extension Page
 - **extension-koni-base** - Custom package, extension base
 - **extension-koni-ui** *(replace extension-ui)* - UI components for the extension to build up the pop-up. 
 - **extension-koni** *(replace extension)* - All injection and background processing logic (main entry).
+
+## Highlight features
+Highlight features will describe or design specify issues
+- [Custom Network, Custom Endpoint](https://github.com/Koniverse/SubWallet-Extension/issues/36)
+- [SubWallet Interactive with other device for signature](https://github.com/Koniverse/SubWallet-Extension/issues/150)
+- [Integrate SubWallet with EVM Dapp](https://github.com/Koniverse/SubWallet-Extension/issues/235)
+- [Optimize SubWallet Architecture for preparing mobile version](https://github.com/Koniverse/SubWallet-Extension/issues/169)
+
