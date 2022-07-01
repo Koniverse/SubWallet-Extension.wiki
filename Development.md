@@ -1,4 +1,21 @@
 # Development Guide
+## Requirement
+- [NodeJS v16](https://nodejs.org/en/)
+- [Yarn package](https://yarnpkg.com/)
+- Run `yarn install` from package folder before start developement or build
+## Development
+1. Start development with `yarn start` or build with `yarn build`
+2. Install the extension
+  - Chrome:
+    - go to `chrome://extensions/`
+    - ensure you have the Development flag set
+    - "Load unpacked" and point to `packages/extension/build`
+    - if developing, after making changes - refresh the extension
+  - Firefox:
+    - go to `about:debugging#addons`
+    - check "Enable add-on debugging"
+    - click on "Load Temporary Add-on" and point to `packages/extension/build/manifest.json`
+    - if developing, after making changes - reload the extension
 
 ## Add API
 - API is defined in folder `packages/extension-koni-base/src/api`
