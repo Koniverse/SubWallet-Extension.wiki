@@ -99,13 +99,3 @@ SubWallet runs test with [jest](https://jestjs.io/).
 To test all code just run `yarn test`
   - Create new file with name `filename.spec.ts` to write test.
   - Some special test file that use localtest and not fit with global test should be name in format `ignore-filename.spec.ts`.
-
-
-## Auto build with Github action
-- Versioning:
-  - Dev version: Trigger any push on koni-dev or any pull request to koni-dev. Build with be named by last commit message on discord depend on config in github action.
-  - Beta version: Any time push code to master with out change manual change version in main package.json file. Version will auto increase by add x.y.z-0 if current version is x.y.z or change to x.y.z-(n+1) if current versoin is x.y.z-n
-  - Stable version:
-    - Manual change version in main file package.json from x.y.z-n to x.y.z
-    - Update CHANGELOG.md include version name
-    - Build release with be push as draft in Github release.
