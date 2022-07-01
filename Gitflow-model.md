@@ -30,5 +30,17 @@
 * **Develop Branch:** A pull request is created by developers from their respective feature branches to merge code to the develop branch. Usually, it is created after features are completed. A pull request is merged to the develop branch by the reviewer. In most cases, a reviewer is a technical lead.
 * **Note:** Although it is possible to skip pull requests and push code directly to branches, they shouldn’t be avoided as they provide better quality and stability for code.
 
+## Master branch
+- Master branch is config to build beta and stable version
+- Master branch only can be changed by admin of repository
+
+## Auto build with Github action
+- When push commit into special branch or create pull request github action with be trigger to create a dev, beta, or stable build depend on branch and commit content.
+  - Dev version: Trigger any push on koni-dev or any pull request to koni-dev. Build with be named by last commit message on discord depend on config in github action.
+  - Beta version: Any time push code to master with out change manual change version in main package.json file. Version will auto increase by add x.y.z-0 if current version is x.y.z or change to x.y.z-(n+1) if current versoin is x.y.z-n
+  - Stable version:
+    - Manual change version in main file package.json from x.y.z-n to x.y.z
+    - Update CHANGELOG.md include version name
+    - Build release with be push as draft in Github release.
 
 
