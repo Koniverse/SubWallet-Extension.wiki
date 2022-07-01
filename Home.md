@@ -33,6 +33,6 @@ All data requests must be called and processed in the background. Extension Page
 Highlight features will describe or design specify issues
 - [Custom Network, Custom Endpoint](https://github.com/Koniverse/SubWallet-Extension/issues/36)
 - [SubWallet Interactive with other device for signature](https://github.com/Koniverse/SubWallet-Extension/issues/150)
-- [Integrate SubWallet with EVM Dapp](https://github.com/Koniverse/SubWallet-Extension/issues/235)
 - [Optimize SubWallet Architecture for preparing mobile version](https://github.com/Koniverse/SubWallet-Extension/issues/169)
+- [Integrate SubWallet with EVM Dapp](https://github.com/Koniverse/SubWallet-Extension/issues/235)
 
