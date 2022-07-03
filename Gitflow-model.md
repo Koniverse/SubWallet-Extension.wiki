@@ -35,7 +35,7 @@
 - Master branch only can be changed by admin of repository
 
 ## Auto build with Github action
-- When push commit into special branch or create pull request github action with be trigger to create a dev, beta, or stable build depend on branch and commit content.
+- When push commit into special branch or create pull request github action will be triggered to create a dev, beta, or stable build depend on branch and commit content.
   - Dev version: Trigger any push on koni-dev or any pull request to koni-dev. Build with be named by last commit message on discord depend on config in github action.
   - Beta version: Any time push code to master with out change manual change version in main package.json file. Version will auto increase by add x.y.z-0 if current version is x.y.z or change to x.y.z-(n+1) if current versoin is x.y.z-n
   - Stable version:
